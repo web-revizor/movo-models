@@ -1,4 +1,12 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/web-revizor/movo/main/docs/logo.png" alt="Movo" width="96">
+
 # Speech models for Movo
+
+[**Download Movo**](https://github.com/web-revizor/movo/releases/latest) · [About the app](https://github.com/web-revizor/movo)
+
+</div>
 
 Copies of the speech models that [Movo](https://github.com/web-revizor/movo) can download, so that a download keeps
 working when the original page changes. Each model is a [release](https://github.com/web-revizor/movo-models/releases)
